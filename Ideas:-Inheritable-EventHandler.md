@@ -1,4 +1,4 @@
-## Making EventHandler inheritable in order to enable user to add custom handlers (X360 controller, etc)
+## Make EventHandler inheritable in order to enable user to add custom handlers (X360 controller, etc)
 ```cpp
 class EventHandler : private api::BaseHandlerComponent { // Removed final qualifier
     using Action = std::function<void(void)>;
