@@ -31,7 +31,7 @@ public:
   void update();
   // ...
 private:
-  X360ControllerHandler controller_;
+  X360ControllerHandler& controller_;
 };
 
 ExtendedEventHandler::ExtendedEventHandler()
