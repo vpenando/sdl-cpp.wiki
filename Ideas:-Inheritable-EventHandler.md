@@ -34,7 +34,9 @@ private:
   X360ControllerHandler controller_;
 };
 
-ExtendedEventHandler::ExtendedEventHandler() : EventHandler(), controller_(add<X360ControllerHandler>()) {
+ExtendedEventHandler::ExtendedEventHandler()
+  : EventHandler(), controller_(add<X360ControllerHandler>())
+{
 }
 
 void ExtendedEventHandler::update() {
